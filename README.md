@@ -75,4 +75,69 @@ The documentation in the `docs/` folder is built using Docusaurus and is automat
 
 ## License
 
+---
+
+## 🧪 Running Tests (Beginner Friendly)
+
+Miden Base contains multiple Rust crates and modules.  
+To ensure everything builds and works correctly, you can run all tests using:
+
+```
+cargo test
+```
+
+This will execute unit tests across all sub-crates in the repository.
+
+If you want to run tests for a specific crate:
+
+```
+cargo test -p <crate-name>
+```
+
+Example:
+
+```
+cargo test -p miden-core
+```
+
+---
+
+## 📚 Building and Viewing Documentation
+
+You can build all crate documentation locally with:
+
+```
+cargo doc --open
+```
+
+This command compiles the documentation and automatically opens it in your browser.
+
+---
+
+## 🗂 Directory Structure (Quick Overview)
+
+- **miden-core** – core cryptographic and mathematical primitives  
+- **miden-serialization** – serialization utilities for Miden data structures  
+- **miden-input** – helpers for working with program inputs  
+- **miden-crypto** – low-level hashing and field arithmetic  
+- **tests/** – integration tests for shared functionality  
+
+This overview helps new contributors navigate the codebase more easily.
+
+---
+
+## 🤝 Contributing
+
+Small contributions — such as improving docs, clarifying examples, or fixing typos —
+are always welcome!
+
+If you are new:
+
+1. Fork this repository  
+2. Create a new branch  
+3. Apply your changes  
+4. Open a Pull Request  
+
+Thank you for helping improve Miden Base!
+
 This project is [MIT licensed](./LICENSE)
